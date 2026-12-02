@@ -18,3 +18,41 @@
 
 /* Use semibold consistently for headings and emphasized text. */
 strong,b{font-weight:600}
+
+/* Shared layout: clearer hierarchy and more breathing room. */
+main{max-width:900px;padding:60px 36px 36px}
+body{line-height:1.65}
+header{padding-bottom:28px;border-color:#e8e8e8}
+h1{font-size:32px;letter-spacing:-.6px;margin:18px 0 20px}
+.back{font-size:14px}
+.years{gap:28px;font-size:14px}
+section{padding:34px 0 38px;border-color:#e8e8e8}
+main>section:not(.home-section){display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:26px}
+.year-heading{margin:0;padding-top:1px}
+.year-heading h2{font-size:20px;color:#555}
+.paper+.paper{margin-top:30px}
+.paper h3,.paper-title{font-size:17px;line-height:1.4;margin-bottom:8px;letter-spacing:-.1px}
+.authors{font-size:14px;line-height:1.65;margin-bottom:7px;color:#777}
+.venue{font-size:13px;line-height:1.8}
+.distinction{font-size:11px;padding:1px 7px;border-radius:4px;background:#f7f9f4}
+.home-header{align-items:center;gap:28px;margin-bottom:24px;padding-bottom:0}
+.home-header h1{font-size:34px;margin:0 0 10px}
+.profile-links{font-size:14px;padding-bottom:26px;border-color:#e8e8e8;line-height:2}
+.home-section{padding:30px 0 34px;border-color:#e8e8e8}
+.home-section h2{font-size:21px;margin-bottom:19px;letter-spacing:-.2px}
+.selected-papers{gap:29px}
+.contribution-note{margin-bottom:22px}
+footer{padding-top:26px;font-size:13px}
+@media(max-width:600px){
+main{padding:32px 22px 26px}
+h1{font-size:28px}
+main>section:not(.home-section){display:block}
+section,.home-section{padding:26px 0 29px}
+.year-heading{margin-bottom:20px}
+.year-heading h2{font-size:19px}
+.paper h3,.paper-title{font-size:16px}
+.paper+.paper{margin-top:27px}
+.home-header{gap:20px;align-items:flex-start}
+.home-header h1{font-size:29px}
+.years{gap:25px}
+}
