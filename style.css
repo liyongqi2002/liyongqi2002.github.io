@@ -56,3 +56,40 @@ section,.home-section{padding:26px 0 29px}
 .home-header h1{font-size:29px}
 .years{gap:25px}
 }
+
+/* Final typography rhythm for the Gill Sans family. */
+body{font-size:16px;color:#292c30;line-height:1.65}
+main{max-width:920px;padding:56px 40px 36px}
+h1{letter-spacing:-.5px}
+.home-header{gap:30px;margin-bottom:22px}
+.home-header h1{font-size:36px;line-height:1.15}
+.home-header img{border-radius:5px}
+.profile-links{padding-bottom:24px;word-spacing:2px}
+.home-section{padding:28px 0 32px}
+.home-section h2{font-size:22px;margin-bottom:18px;color:#292c30}
+.paper h3,.paper-title{font-size:18px;line-height:1.45;letter-spacing:0;margin-bottom:7px}
+.authors{color:#70757a;line-height:1.6;margin-bottom:6px}
+.venue{line-height:1.7;color:#50565b}
+.paper+.paper{margin-top:28px}
+.selected-papers{gap:28px}
+.contribution-note{font-size:13px;margin-top:-8px;margin-bottom:23px}
+main>section:not(.home-section){grid-template-columns:64px minmax(0,1fr);column-gap:28px;padding:32px 0 36px}
+.year-heading h2{font-size:20px;color:#74797d;line-height:1.45}
+.distinction{vertical-align:baseline;background:#f5f7f2;border-color:#dfe5d8;color:#526443;line-height:1.6}
+footer{color:#8a8e92}
+@media(max-width:600px){
+main{padding:30px 22px 28px}
+.home-header{gap:20px;align-items:center}
+.home-header h1{font-size:30px}
+.home-header>div:first-child{width:86px!important;height:106px!important}
+.home-header>div:first-child>div{width:86px!important;height:106px!important}
+.profile-links{font-size:14px;line-height:2;word-spacing:0}
+.home-section{padding:25px 0 28px}
+.home-section h2{font-size:21px}
+.paper h3,.paper-title{font-size:17px;line-height:1.45}
+.authors{font-size:14px}
+.venue{font-size:13px;line-height:1.85}
+main>section:not(.home-section){padding:26px 0 30px}
+.year-heading{margin-bottom:18px}
+.distinction{margin-left:5px;font-size:11px}
+}
